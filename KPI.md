@@ -1,11 +1,11 @@
 # NORTHBENCH KPI - nightly health + business metrics
 
-**Last run: 2026-12-12 17:59 UTC** - ATTENTION NEEDED
+**Last run: 2026-12-13 17:28 UTC** - ATTENTION NEEDED
 
 | system | status | detail |
 |---|---|---|
-| courier | OK | http 200 in 0.61s |
-| vault | OK | 249 keys, index intact, 0.26s |
+| courier | OK | http 200 in 0.76s |
+| vault | OK | 249 keys, index intact, 0.34s |
 | shop | OK | 18/18 listings answer |
 | site | FAIL | home 200, 0 pages in sitemap |
 
@@ -27,9 +27,17 @@
 
 Payout gate: $100 in sales revenue unlocks the 16 email workflows.
 
+## Week in numbers (auto, Sundays)
+
+- pageviews, 7 days: 0
+- site->shop clicks, 7 days: 0
+- revenue to date: $0.0
+- sales to date: 3
+- telegram members: 2
+
 ## History
 
-- 2026-12-12 17:59 UTC - **ATTENTION** (courier ok, vault ok, shop ok, site FAIL, revenue $0.0, sales 3, pv n/a, tg 2)
+- 2026-12-13 17:28 UTC - **ATTENTION** (courier ok, vault ok, shop ok, site FAIL, revenue $0.0, sales 3, pv n/a, tg 2)
 - 2026-10-23 08:27 UTC - OK (courier ok, vault ok, shop ok, site ok, revenue $0.0, sales 3, pv 256, tg 2)
 - 2026-10-22 08:31 UTC - OK (courier ok, vault ok, shop ok, site ok, revenue $0.0, sales 3, pv 528, tg 2)
 - 2026-10-21 08:29 UTC - OK (courier ok, vault ok, shop ok, site ok, revenue $0.0, sales 3, pv 403, tg 2)
@@ -59,3 +67,4 @@ Payout gate: $100 in sales revenue unlocks the 16 email workflows.
 - WEEK 2026-11-22 | rev=0.0 | pv7=0 | go7=0 | tg=2
 - WEEK 2026-11-29 | rev=0.0 | pv7=0 | go7=0 | tg=2
 - WEEK 2026-12-06 | rev=0.0 | pv7=0 | go7=0 | tg=2
+- WEEK 2026-12-13 | rev=0.0 | pv7=0 | go7=0 | tg=2
