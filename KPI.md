@@ -1,11 +1,11 @@
 # NORTHBENCH KPI - nightly health + business metrics
 
-**Last run: 2026-12-27 10:07 UTC** - ATTENTION NEEDED
+**Last run: 2026-12-28 11:14 UTC** - ATTENTION NEEDED
 
 | system | status | detail |
 |---|---|---|
-| courier | OK | http 200 in 0.53s |
-| vault | OK | 249 keys, index intact, 0.24s |
+| courier | OK | http 200 in 0.61s |
+| vault | OK | 249 keys, index intact, 0.3s |
 | shop | OK | 18/18 listings answer |
 | site | FAIL | home 200, 0 pages in sitemap |
 
@@ -27,18 +27,9 @@
 
 Payout gate: $100 in sales revenue unlocks the 16 email workflows.
 
-## Week in numbers (auto, Sundays)
-
-- pageviews, 7 days: 0
-- site->shop clicks, 7 days: 0
-- revenue to date: $0.0
-- sales to date: 3
-- telegram members: 2
-
 ## History
 
-- 2026-12-27 10:07 UTC - **ATTENTION** (courier ok, vault ok, shop ok, site FAIL, revenue $0.0, sales 3, pv n/a, tg 2)
-- 2026-10-21 08:29 UTC - OK (courier ok, vault ok, shop ok, site ok, revenue $0.0, sales 3, pv 403, tg 2)
+- 2026-12-28 11:14 UTC - **ATTENTION** (courier ok, vault ok, shop ok, site FAIL, revenue $0.0, sales 3, pv n/a, tg 2)
 - 2026-10-20 08:26 UTC - OK (courier ok, vault ok, shop ok, site ok, revenue $0, sales 0, pv 30, tg 2)
 - 2026-10-19 23:20 UTC - **ATTENTION** (courier ok, vault FAIL, shop ok, site ok, revenue $0, sales 0, pv n/a, tg 2)
 - 2026-10-19 23:10 UTC - **ATTENTION** (courier ok, vault FAIL, shop ok, site ok, revenue $0, sales 0, pv n/a, tg 2)
